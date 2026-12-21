@@ -1,0 +1,76 @@
+Case,ID,Time,Host,User,Source,Event,Detail
+01,E1,2026-11-10T08:10:00Z,LAB1,system,Local,Socket,TCP 0.0.0.0:5040 LISTENING PID 12332
+01,E2,2026-11-10T08:10:00Z,LAB1,dev,192.0.2.8,Socket,TCP local port 51410 remote 443 ESTABLISHED PID 4412
+01,E3,2026-11-10T08:10:01Z,LAB1,system,Local,Process,"PID 12332 InventoryAgent.exe signed, running since 07:10"
+01,E4,2026-11-10T08:10:01Z,LAB1,dev,Local,Process,PID 4412 browser.exe
+01,E5,2026-11-10T08:10:05Z,LAB1,it,Inventory,Baseline,Approved InventoryAgent version and hash confirmed. Expected listener TCP 5040.
+01,E6,2026-11-10T08:10:09Z,LAB1,system,Local,Socket,TCP 127.0.0.1:9000 LISTENING PID 780
+02,E1,2026-11-11T08:00:00Z,PC-A,dev,10.0.0.8,Lease,DHCP lease granted until 11:55
+02,E2,2026-11-11T11:55:00Z,PC-A,dev,10.0.0.8,Release,Lease released
+02,E3,2026-11-11T12:00:00Z,PC-B,mira,10.0.0.8,Lease,DHCP lease granted until 15:00
+02,E4,2026-11-11T12:05:00Z,GW1,unknown,10.0.0.8,Allow,TCP source port 51512 translated to 198.51.100.2:63001 for 192.0.2.20:443
+02,E5,2026-11-11T12:05:02Z,PC-A,dev,10.0.0.9,Lease,DHCP lease granted
+02,E6,2026-11-11T12:06:00Z,PC-B,mira,Sensor,Gap,Process data unavailable from 12:01 to 12:05
+03,E1,2026-11-12T09:01:02Z,PC2,sara,10.0.0.4,DNS,A portal.example.test
+03,E2,2026-11-12T09:01:03Z,PC2,sara,10.0.0.53,Reply,portal.example.test returned 192.0.2.20
+03,E3,2026-11-12T09:01:04Z,PC2,sara,10.0.0.4,Allow,Firewall permits connection to proxy
+03,E4,2026-11-12T09:01:05Z,PC2,sara,Proxy,Deny,R17 portal.example.test HTTP 403 blocked by policy
+03,E5,2026-11-12T09:01:11Z,PC2,sara,Proxy,Allow,R18 intranet.example.test HTTP 200
+03,E6,2026-11-12T09:01:34Z,PC2,sara,Sensor,Gap,Endpoint monitoring missing for previous hour
+04,E1,2026-11-13T13:00:00Z,DC1,ops1,ITSM,Change,CH-14 authorizes printer support group only
+04,E2,2026-11-13T13:02:00Z,DC1,ops1,10.0.0.12,4728,Added temp7 to PrinterUsers
+04,E3,2026-11-13T13:03:00Z,DC1,ops1,10.0.0.12,4728,Added temp7 to FinanceAdmins
+04,E4,2026-11-13T13:04:00Z,DC1,ops1,10.0.0.12,Logoff,Session ended
+04,E5,2026-11-13T13:06:00Z,DC1,lead,Callback,Verification,Change owner denies approval for FinanceAdmins
+04,E6,2026-11-13T13:08:00Z,DC1,system,Audit,Coverage,Finance file-read audit still pending
+05,E1,2026-11-14T09:02:00Z,FIN4,mira,192.0.2.12,4625,Type 10 failure
+05,E2,2026-11-14T09:03:00Z,FIN4,mira,192.0.2.12,4625,Type 10 failure
+05,E3,2026-11-14T09:04:00Z,FIN4,backup,10.0.0.5,4624,Type 3 success LogonId 0x50
+05,E4,2026-11-14T09:06:00Z,FIN4,mira,192.0.2.12,4624,Type 10 success LogonId 0x91
+05,E5,2026-11-14T09:06:25Z,FIN4,mira,Local,4688,Session 0x91 explorer.exe started
+05,E6,2026-11-14T09:11:00Z,FIN4,mira,Callback,Verification,User denies any remote access today
+06,E1,2026-11-15T02:00:00Z,APP3,ops,ITSM,Change,CH-51 approved service credential rotation from 02:00 to 02:10
+06,E2,2026-11-15T02:01:00Z,APP3,svc_sync,10.0.0.20,4625,"Service failure, old credential"
+06,E3,2026-11-15T02:02:00Z,APP3,svc_sync,10.0.0.20,4625,Service failure
+06,E4,2026-11-15T02:02:30Z,APP3,dev,10.0.0.13,4625,Interactive sign-in failure
+06,E5,2026-11-15T02:03:00Z,APP3,svc_sync,10.0.0.20,4625,Service failure
+06,E6,2026-11-15T02:04:00Z,APP3,svc_sync,10.0.0.20,4624,Type 5 success from approved host
+06,E7,2026-11-15T02:09:00Z,APP3,ops,ITSM,Verification,CH-51 confirmed by owner. Service healthy after stored credential updated. No unexpected sessions.
+07,E1,2026-11-16T10:01:00Z,MX1,dev,Gateway,Mail,Message M7 Payroll from benefits.example.test DMARC fail delivered
+07,E2,2026-11-16T10:01:02Z,MX1,scanner,Gateway,Visit,Automatic sandbox checks outside.example.test
+07,E3,2026-11-16T10:02:00Z,MX1,amy,Gateway,Mail,M7 also delivered to amy
+07,E4,2026-11-16T10:06:00Z,PC4,dev,Proxy,Visit,Browser request outside.example.test HTTP 200
+07,E5,2026-11-16T10:07:00Z,PC2,amy,Helpdesk,Report,User reported message unopened
+07,E6,2026-11-16T10:08:00Z,PC4,dev,Callback,Report,Employee reports entering their password on the linked page
+08,E1,2026-11-17T09:00:00Z,PC8,system,EDR,Process,Signed HealthAgent.exe GUID G7 package=A77
+08,E2,2026-11-17T09:00:01Z,PC8,system,192.0.2.44,Connect,G7 updates.example.test TCP 443 bytes 220
+08,E3,2026-11-17T09:01:02Z,PC8,system,192.0.2.44,Connect,G7 updates.example.test TCP 443 bytes 218
+08,E4,2026-11-17T09:02:01Z,PC8,system,192.0.2.44,Connect,G7 updates.example.test TCP 443 bytes 224
+08,E5,2026-11-17T09:03:01Z,PC8,system,192.0.2.44,Connect,G7 updates.example.test TCP 443 bytes 221
+08,E6,2026-11-17T09:04:30Z,PC8,it,Inventory,Baseline,A77 hash and signature match. HealthAgent checks updates.example.test every minute on 50 managed hosts.
+09,E1,2026-11-18T10:01:00Z,Cloud,dev,192.0.2.4,SignIn,S1 managed device city A
+09,E2,2026-11-18T10:04:00Z,Cloud,dev,198.51.100.9,SignIn,S2 unknown device city B
+09,E3,2026-11-18T10:04:08Z,Cloud,dev,Identity,MFA,S2 satisfied by existing claim
+09,E4,2026-11-18T10:05:00Z,Cloud,dev,Audit,Consent,S2 NotesPro Mail.Read permission granted
+09,E5,2026-11-18T10:06:00Z,Cloud,dev,Network,Baseline,City B also hosts an approved VPN exit
+09,E6,2026-11-18T10:08:00Z,Cloud,dev,Callback,Report,User denies consent and does not recognize NotesPro
+10,E1,2026-11-19T11:59:00Z,FILE1,backup,Backup,Health,Last restore validation date unknown
+10,E2,2026-11-19T12:00:00Z,FILE1,nina,PC9,Rename,900 files renamed in 120 seconds from client PC9
+10,E3,2026-11-19T12:01:00Z,FILE1,ops,ITSM,Change,No approved migration or bulk rename
+10,E4,2026-11-19T12:02:10Z,FILE1,staff,Helpdesk,Outage,Multiple staff cannot open shared documents
+10,E5,2026-11-19T12:02:25Z,PC9,nina,EDR,Alert,"Unusual file modification rate, prevention unconfirmed"
+10,E6,2026-11-19T12:03:00Z,FILE1,staff,Helpdesk,Report,Other team shares under review
+11,E1,2026-11-20T14:00:00Z,TEST,qa,Audit,Test,C1 unauthorized global group add
+11,E2,2026-11-20T14:01:00Z,TEST,qa,Audit,Test,C2 approved group add
+11,E3,2026-11-20T14:02:00Z,TEST,qa,Audit,Test,C3 unauthorized global group add
+11,E4,2026-11-20T14:03:00Z,TEST,qa,Audit,Test,C4 unauthorized change via second log source
+11,E5,2026-11-20T14:04:00Z,TEST,qa,SIEM,Health,Second source has unmapped member field
+11,E6,2026-11-20T14:05:00Z,TEST,qa,SIEM,Result,"Full alert list C1, C2 and C3 only"
+12,E1,2026-11-21T16:00:00Z,TEST,qa,10.0.0.9,4625,Lab logon failure
+12,E2,2026-11-21T16:01:00Z,FIN7,ana,192.0.2.70,4625,Remote login failed
+12,E3,2026-11-21T16:01:30Z,FIN7,backup,10.0.0.6,4624,Approved service session BX3
+12,E4,2026-11-21T16:02:00Z,FIN7,ana,192.0.2.70,4624,"Type 10 success, correlated session FX9"
+12,E5,2026-11-21T16:06:00Z,FIN7,ana,ERP,Export,FX9 export completed 78 internal finance records
+12,E6,2026-11-21T16:07:00Z,FIN7,ana,Proxy,Deny,"FX9 external upload blocked, zero body bytes sent"
+12,E7,2026-11-21T16:09:00Z,FIN7,ana,Callback,Report,Employee denies remote login and export
+12,E8,2026-11-21T16:10:00Z,FIN7,ops,ITSM,Status,No containment confirmation. Finance owner available.

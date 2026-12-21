@@ -1,0 +1,752 @@
+[
+  {
+    "Case": "01",
+    "ID": "E1",
+    "Time": "2026-11-10T08:10:00Z",
+    "Host": "LAB1",
+    "User": "system",
+    "Source": "Local",
+    "Event": "Socket",
+    "Detail": "TCP 0.0.0.0:5040 LISTENING PID 12332"
+  },
+  {
+    "Case": "01",
+    "ID": "E2",
+    "Time": "2026-11-10T08:10:00Z",
+    "Host": "LAB1",
+    "User": "dev",
+    "Source": "192.0.2.8",
+    "Event": "Socket",
+    "Detail": "TCP local port 51410 remote 443 ESTABLISHED PID 4412"
+  },
+  {
+    "Case": "01",
+    "ID": "E3",
+    "Time": "2026-11-10T08:10:01Z",
+    "Host": "LAB1",
+    "User": "system",
+    "Source": "Local",
+    "Event": "Process",
+    "Detail": "PID 12332 InventoryAgent.exe signed, running since 07:10"
+  },
+  {
+    "Case": "01",
+    "ID": "E4",
+    "Time": "2026-11-10T08:10:01Z",
+    "Host": "LAB1",
+    "User": "dev",
+    "Source": "Local",
+    "Event": "Process",
+    "Detail": "PID 4412 browser.exe"
+  },
+  {
+    "Case": "01",
+    "ID": "E5",
+    "Time": "2026-11-10T08:10:05Z",
+    "Host": "LAB1",
+    "User": "it",
+    "Source": "Inventory",
+    "Event": "Baseline",
+    "Detail": "Approved InventoryAgent version and hash confirmed. Expected listener TCP 5040."
+  },
+  {
+    "Case": "01",
+    "ID": "E6",
+    "Time": "2026-11-10T08:10:09Z",
+    "Host": "LAB1",
+    "User": "system",
+    "Source": "Local",
+    "Event": "Socket",
+    "Detail": "TCP 127.0.0.1:9000 LISTENING PID 780"
+  },
+  {
+    "Case": "02",
+    "ID": "E1",
+    "Time": "2026-11-11T08:00:00Z",
+    "Host": "PC-A",
+    "User": "dev",
+    "Source": "10.0.0.8",
+    "Event": "Lease",
+    "Detail": "DHCP lease granted until 11:55"
+  },
+  {
+    "Case": "02",
+    "ID": "E2",
+    "Time": "2026-11-11T11:55:00Z",
+    "Host": "PC-A",
+    "User": "dev",
+    "Source": "10.0.0.8",
+    "Event": "Release",
+    "Detail": "Lease released"
+  },
+  {
+    "Case": "02",
+    "ID": "E3",
+    "Time": "2026-11-11T12:00:00Z",
+    "Host": "PC-B",
+    "User": "mira",
+    "Source": "10.0.0.8",
+    "Event": "Lease",
+    "Detail": "DHCP lease granted until 15:00"
+  },
+  {
+    "Case": "02",
+    "ID": "E4",
+    "Time": "2026-11-11T12:05:00Z",
+    "Host": "GW1",
+    "User": "unknown",
+    "Source": "10.0.0.8",
+    "Event": "Allow",
+    "Detail": "TCP source port 51512 translated to 198.51.100.2:63001 for 192.0.2.20:443"
+  },
+  {
+    "Case": "02",
+    "ID": "E5",
+    "Time": "2026-11-11T12:05:02Z",
+    "Host": "PC-A",
+    "User": "dev",
+    "Source": "10.0.0.9",
+    "Event": "Lease",
+    "Detail": "DHCP lease granted"
+  },
+  {
+    "Case": "02",
+    "ID": "E6",
+    "Time": "2026-11-11T12:06:00Z",
+    "Host": "PC-B",
+    "User": "mira",
+    "Source": "Sensor",
+    "Event": "Gap",
+    "Detail": "Process data unavailable from 12:01 to 12:05"
+  },
+  {
+    "Case": "03",
+    "ID": "E1",
+    "Time": "2026-11-12T09:01:02Z",
+    "Host": "PC2",
+    "User": "sara",
+    "Source": "10.0.0.4",
+    "Event": "DNS",
+    "Detail": "A portal.example.test"
+  },
+  {
+    "Case": "03",
+    "ID": "E2",
+    "Time": "2026-11-12T09:01:03Z",
+    "Host": "PC2",
+    "User": "sara",
+    "Source": "10.0.0.53",
+    "Event": "Reply",
+    "Detail": "portal.example.test returned 192.0.2.20"
+  },
+  {
+    "Case": "03",
+    "ID": "E3",
+    "Time": "2026-11-12T09:01:04Z",
+    "Host": "PC2",
+    "User": "sara",
+    "Source": "10.0.0.4",
+    "Event": "Allow",
+    "Detail": "Firewall permits connection to proxy"
+  },
+  {
+    "Case": "03",
+    "ID": "E4",
+    "Time": "2026-11-12T09:01:05Z",
+    "Host": "PC2",
+    "User": "sara",
+    "Source": "Proxy",
+    "Event": "Deny",
+    "Detail": "R17 portal.example.test HTTP 403 blocked by policy"
+  },
+  {
+    "Case": "03",
+    "ID": "E5",
+    "Time": "2026-11-12T09:01:11Z",
+    "Host": "PC2",
+    "User": "sara",
+    "Source": "Proxy",
+    "Event": "Allow",
+    "Detail": "R18 intranet.example.test HTTP 200"
+  },
+  {
+    "Case": "03",
+    "ID": "E6",
+    "Time": "2026-11-12T09:01:34Z",
+    "Host": "PC2",
+    "User": "sara",
+    "Source": "Sensor",
+    "Event": "Gap",
+    "Detail": "Endpoint monitoring missing for previous hour"
+  },
+  {
+    "Case": "04",
+    "ID": "E1",
+    "Time": "2026-11-13T13:00:00Z",
+    "Host": "DC1",
+    "User": "ops1",
+    "Source": "ITSM",
+    "Event": "Change",
+    "Detail": "CH-14 authorizes printer support group only"
+  },
+  {
+    "Case": "04",
+    "ID": "E2",
+    "Time": "2026-11-13T13:02:00Z",
+    "Host": "DC1",
+    "User": "ops1",
+    "Source": "10.0.0.12",
+    "Event": "4728",
+    "Detail": "Added temp7 to PrinterUsers"
+  },
+  {
+    "Case": "04",
+    "ID": "E3",
+    "Time": "2026-11-13T13:03:00Z",
+    "Host": "DC1",
+    "User": "ops1",
+    "Source": "10.0.0.12",
+    "Event": "4728",
+    "Detail": "Added temp7 to FinanceAdmins"
+  },
+  {
+    "Case": "04",
+    "ID": "E4",
+    "Time": "2026-11-13T13:04:00Z",
+    "Host": "DC1",
+    "User": "ops1",
+    "Source": "10.0.0.12",
+    "Event": "Logoff",
+    "Detail": "Session ended"
+  },
+  {
+    "Case": "04",
+    "ID": "E5",
+    "Time": "2026-11-13T13:06:00Z",
+    "Host": "DC1",
+    "User": "lead",
+    "Source": "Callback",
+    "Event": "Verification",
+    "Detail": "Change owner denies approval for FinanceAdmins"
+  },
+  {
+    "Case": "04",
+    "ID": "E6",
+    "Time": "2026-11-13T13:08:00Z",
+    "Host": "DC1",
+    "User": "system",
+    "Source": "Audit",
+    "Event": "Coverage",
+    "Detail": "Finance file-read audit still pending"
+  },
+  {
+    "Case": "05",
+    "ID": "E1",
+    "Time": "2026-11-14T09:02:00Z",
+    "Host": "FIN4",
+    "User": "mira",
+    "Source": "192.0.2.12",
+    "Event": "4625",
+    "Detail": "Type 10 failure"
+  },
+  {
+    "Case": "05",
+    "ID": "E2",
+    "Time": "2026-11-14T09:03:00Z",
+    "Host": "FIN4",
+    "User": "mira",
+    "Source": "192.0.2.12",
+    "Event": "4625",
+    "Detail": "Type 10 failure"
+  },
+  {
+    "Case": "05",
+    "ID": "E3",
+    "Time": "2026-11-14T09:04:00Z",
+    "Host": "FIN4",
+    "User": "backup",
+    "Source": "10.0.0.5",
+    "Event": "4624",
+    "Detail": "Type 3 success LogonId 0x50"
+  },
+  {
+    "Case": "05",
+    "ID": "E4",
+    "Time": "2026-11-14T09:06:00Z",
+    "Host": "FIN4",
+    "User": "mira",
+    "Source": "192.0.2.12",
+    "Event": "4624",
+    "Detail": "Type 10 success LogonId 0x91"
+  },
+  {
+    "Case": "05",
+    "ID": "E5",
+    "Time": "2026-11-14T09:06:25Z",
+    "Host": "FIN4",
+    "User": "mira",
+    "Source": "Local",
+    "Event": "4688",
+    "Detail": "Session 0x91 explorer.exe started"
+  },
+  {
+    "Case": "05",
+    "ID": "E6",
+    "Time": "2026-11-14T09:11:00Z",
+    "Host": "FIN4",
+    "User": "mira",
+    "Source": "Callback",
+    "Event": "Verification",
+    "Detail": "User denies any remote access today"
+  },
+  {
+    "Case": "06",
+    "ID": "E1",
+    "Time": "2026-11-15T02:00:00Z",
+    "Host": "APP3",
+    "User": "ops",
+    "Source": "ITSM",
+    "Event": "Change",
+    "Detail": "CH-51 approved service credential rotation from 02:00 to 02:10"
+  },
+  {
+    "Case": "06",
+    "ID": "E2",
+    "Time": "2026-11-15T02:01:00Z",
+    "Host": "APP3",
+    "User": "svc_sync",
+    "Source": "10.0.0.20",
+    "Event": "4625",
+    "Detail": "Service failure, old credential"
+  },
+  {
+    "Case": "06",
+    "ID": "E3",
+    "Time": "2026-11-15T02:02:00Z",
+    "Host": "APP3",
+    "User": "svc_sync",
+    "Source": "10.0.0.20",
+    "Event": "4625",
+    "Detail": "Service failure"
+  },
+  {
+    "Case": "06",
+    "ID": "E4",
+    "Time": "2026-11-15T02:02:30Z",
+    "Host": "APP3",
+    "User": "dev",
+    "Source": "10.0.0.13",
+    "Event": "4625",
+    "Detail": "Interactive sign-in failure"
+  },
+  {
+    "Case": "06",
+    "ID": "E5",
+    "Time": "2026-11-15T02:03:00Z",
+    "Host": "APP3",
+    "User": "svc_sync",
+    "Source": "10.0.0.20",
+    "Event": "4625",
+    "Detail": "Service failure"
+  },
+  {
+    "Case": "06",
+    "ID": "E6",
+    "Time": "2026-11-15T02:04:00Z",
+    "Host": "APP3",
+    "User": "svc_sync",
+    "Source": "10.0.0.20",
+    "Event": "4624",
+    "Detail": "Type 5 success from approved host"
+  },
+  {
+    "Case": "06",
+    "ID": "E7",
+    "Time": "2026-11-15T02:09:00Z",
+    "Host": "APP3",
+    "User": "ops",
+    "Source": "ITSM",
+    "Event": "Verification",
+    "Detail": "CH-51 confirmed by owner. Service healthy after stored credential updated. No unexpected sessions."
+  },
+  {
+    "Case": "07",
+    "ID": "E1",
+    "Time": "2026-11-16T10:01:00Z",
+    "Host": "MX1",
+    "User": "dev",
+    "Source": "Gateway",
+    "Event": "Mail",
+    "Detail": "Message M7 Payroll from benefits.example.test DMARC fail delivered"
+  },
+  {
+    "Case": "07",
+    "ID": "E2",
+    "Time": "2026-11-16T10:01:02Z",
+    "Host": "MX1",
+    "User": "scanner",
+    "Source": "Gateway",
+    "Event": "Visit",
+    "Detail": "Automatic sandbox checks outside.example.test"
+  },
+  {
+    "Case": "07",
+    "ID": "E3",
+    "Time": "2026-11-16T10:02:00Z",
+    "Host": "MX1",
+    "User": "amy",
+    "Source": "Gateway",
+    "Event": "Mail",
+    "Detail": "M7 also delivered to amy"
+  },
+  {
+    "Case": "07",
+    "ID": "E4",
+    "Time": "2026-11-16T10:06:00Z",
+    "Host": "PC4",
+    "User": "dev",
+    "Source": "Proxy",
+    "Event": "Visit",
+    "Detail": "Browser request outside.example.test HTTP 200"
+  },
+  {
+    "Case": "07",
+    "ID": "E5",
+    "Time": "2026-11-16T10:07:00Z",
+    "Host": "PC2",
+    "User": "amy",
+    "Source": "Helpdesk",
+    "Event": "Report",
+    "Detail": "User reported message unopened"
+  },
+  {
+    "Case": "07",
+    "ID": "E6",
+    "Time": "2026-11-16T10:08:00Z",
+    "Host": "PC4",
+    "User": "dev",
+    "Source": "Callback",
+    "Event": "Report",
+    "Detail": "Employee reports entering their password on the linked page"
+  },
+  {
+    "Case": "08",
+    "ID": "E1",
+    "Time": "2026-11-17T09:00:00Z",
+    "Host": "PC8",
+    "User": "system",
+    "Source": "EDR",
+    "Event": "Process",
+    "Detail": "Signed HealthAgent.exe GUID G7 package=A77"
+  },
+  {
+    "Case": "08",
+    "ID": "E2",
+    "Time": "2026-11-17T09:00:01Z",
+    "Host": "PC8",
+    "User": "system",
+    "Source": "192.0.2.44",
+    "Event": "Connect",
+    "Detail": "G7 updates.example.test TCP 443 bytes 220"
+  },
+  {
+    "Case": "08",
+    "ID": "E3",
+    "Time": "2026-11-17T09:01:02Z",
+    "Host": "PC8",
+    "User": "system",
+    "Source": "192.0.2.44",
+    "Event": "Connect",
+    "Detail": "G7 updates.example.test TCP 443 bytes 218"
+  },
+  {
+    "Case": "08",
+    "ID": "E4",
+    "Time": "2026-11-17T09:02:01Z",
+    "Host": "PC8",
+    "User": "system",
+    "Source": "192.0.2.44",
+    "Event": "Connect",
+    "Detail": "G7 updates.example.test TCP 443 bytes 224"
+  },
+  {
+    "Case": "08",
+    "ID": "E5",
+    "Time": "2026-11-17T09:03:01Z",
+    "Host": "PC8",
+    "User": "system",
+    "Source": "192.0.2.44",
+    "Event": "Connect",
+    "Detail": "G7 updates.example.test TCP 443 bytes 221"
+  },
+  {
+    "Case": "08",
+    "ID": "E6",
+    "Time": "2026-11-17T09:04:30Z",
+    "Host": "PC8",
+    "User": "it",
+    "Source": "Inventory",
+    "Event": "Baseline",
+    "Detail": "A77 hash and signature match. HealthAgent checks updates.example.test every minute on 50 managed hosts."
+  },
+  {
+    "Case": "09",
+    "ID": "E1",
+    "Time": "2026-11-18T10:01:00Z",
+    "Host": "Cloud",
+    "User": "dev",
+    "Source": "192.0.2.4",
+    "Event": "SignIn",
+    "Detail": "S1 managed device city A"
+  },
+  {
+    "Case": "09",
+    "ID": "E2",
+    "Time": "2026-11-18T10:04:00Z",
+    "Host": "Cloud",
+    "User": "dev",
+    "Source": "198.51.100.9",
+    "Event": "SignIn",
+    "Detail": "S2 unknown device city B"
+  },
+  {
+    "Case": "09",
+    "ID": "E3",
+    "Time": "2026-11-18T10:04:08Z",
+    "Host": "Cloud",
+    "User": "dev",
+    "Source": "Identity",
+    "Event": "MFA",
+    "Detail": "S2 satisfied by existing claim"
+  },
+  {
+    "Case": "09",
+    "ID": "E4",
+    "Time": "2026-11-18T10:05:00Z",
+    "Host": "Cloud",
+    "User": "dev",
+    "Source": "Audit",
+    "Event": "Consent",
+    "Detail": "S2 NotesPro Mail.Read permission granted"
+  },
+  {
+    "Case": "09",
+    "ID": "E5",
+    "Time": "2026-11-18T10:06:00Z",
+    "Host": "Cloud",
+    "User": "dev",
+    "Source": "Network",
+    "Event": "Baseline",
+    "Detail": "City B also hosts an approved VPN exit"
+  },
+  {
+    "Case": "09",
+    "ID": "E6",
+    "Time": "2026-11-18T10:08:00Z",
+    "Host": "Cloud",
+    "User": "dev",
+    "Source": "Callback",
+    "Event": "Report",
+    "Detail": "User denies consent and does not recognize NotesPro"
+  },
+  {
+    "Case": "10",
+    "ID": "E1",
+    "Time": "2026-11-19T11:59:00Z",
+    "Host": "FILE1",
+    "User": "backup",
+    "Source": "Backup",
+    "Event": "Health",
+    "Detail": "Last restore validation date unknown"
+  },
+  {
+    "Case": "10",
+    "ID": "E2",
+    "Time": "2026-11-19T12:00:00Z",
+    "Host": "FILE1",
+    "User": "nina",
+    "Source": "PC9",
+    "Event": "Rename",
+    "Detail": "900 files renamed in 120 seconds from client PC9"
+  },
+  {
+    "Case": "10",
+    "ID": "E3",
+    "Time": "2026-11-19T12:01:00Z",
+    "Host": "FILE1",
+    "User": "ops",
+    "Source": "ITSM",
+    "Event": "Change",
+    "Detail": "No approved migration or bulk rename"
+  },
+  {
+    "Case": "10",
+    "ID": "E4",
+    "Time": "2026-11-19T12:02:10Z",
+    "Host": "FILE1",
+    "User": "staff",
+    "Source": "Helpdesk",
+    "Event": "Outage",
+    "Detail": "Multiple staff cannot open shared documents"
+  },
+  {
+    "Case": "10",
+    "ID": "E5",
+    "Time": "2026-11-19T12:02:25Z",
+    "Host": "PC9",
+    "User": "nina",
+    "Source": "EDR",
+    "Event": "Alert",
+    "Detail": "Unusual file modification rate, prevention unconfirmed"
+  },
+  {
+    "Case": "10",
+    "ID": "E6",
+    "Time": "2026-11-19T12:03:00Z",
+    "Host": "FILE1",
+    "User": "staff",
+    "Source": "Helpdesk",
+    "Event": "Report",
+    "Detail": "Other team shares under review"
+  },
+  {
+    "Case": "11",
+    "ID": "E1",
+    "Time": "2026-11-20T14:00:00Z",
+    "Host": "TEST",
+    "User": "qa",
+    "Source": "Audit",
+    "Event": "Test",
+    "Detail": "C1 unauthorized global group add"
+  },
+  {
+    "Case": "11",
+    "ID": "E2",
+    "Time": "2026-11-20T14:01:00Z",
+    "Host": "TEST",
+    "User": "qa",
+    "Source": "Audit",
+    "Event": "Test",
+    "Detail": "C2 approved group add"
+  },
+  {
+    "Case": "11",
+    "ID": "E3",
+    "Time": "2026-11-20T14:02:00Z",
+    "Host": "TEST",
+    "User": "qa",
+    "Source": "Audit",
+    "Event": "Test",
+    "Detail": "C3 unauthorized global group add"
+  },
+  {
+    "Case": "11",
+    "ID": "E4",
+    "Time": "2026-11-20T14:03:00Z",
+    "Host": "TEST",
+    "User": "qa",
+    "Source": "Audit",
+    "Event": "Test",
+    "Detail": "C4 unauthorized change via second log source"
+  },
+  {
+    "Case": "11",
+    "ID": "E5",
+    "Time": "2026-11-20T14:04:00Z",
+    "Host": "TEST",
+    "User": "qa",
+    "Source": "SIEM",
+    "Event": "Health",
+    "Detail": "Second source has unmapped member field"
+  },
+  {
+    "Case": "11",
+    "ID": "E6",
+    "Time": "2026-11-20T14:05:00Z",
+    "Host": "TEST",
+    "User": "qa",
+    "Source": "SIEM",
+    "Event": "Result",
+    "Detail": "Full alert list C1, C2 and C3 only"
+  },
+  {
+    "Case": "12",
+    "ID": "E1",
+    "Time": "2026-11-21T16:00:00Z",
+    "Host": "TEST",
+    "User": "qa",
+    "Source": "10.0.0.9",
+    "Event": "4625",
+    "Detail": "Lab logon failure"
+  },
+  {
+    "Case": "12",
+    "ID": "E2",
+    "Time": "2026-11-21T16:01:00Z",
+    "Host": "FIN7",
+    "User": "ana",
+    "Source": "192.0.2.70",
+    "Event": "4625",
+    "Detail": "Remote login failed"
+  },
+  {
+    "Case": "12",
+    "ID": "E3",
+    "Time": "2026-11-21T16:01:30Z",
+    "Host": "FIN7",
+    "User": "backup",
+    "Source": "10.0.0.6",
+    "Event": "4624",
+    "Detail": "Approved service session BX3"
+  },
+  {
+    "Case": "12",
+    "ID": "E4",
+    "Time": "2026-11-21T16:02:00Z",
+    "Host": "FIN7",
+    "User": "ana",
+    "Source": "192.0.2.70",
+    "Event": "4624",
+    "Detail": "Type 10 success, correlated session FX9"
+  },
+  {
+    "Case": "12",
+    "ID": "E5",
+    "Time": "2026-11-21T16:06:00Z",
+    "Host": "FIN7",
+    "User": "ana",
+    "Source": "ERP",
+    "Event": "Export",
+    "Detail": "FX9 export completed 78 internal finance records"
+  },
+  {
+    "Case": "12",
+    "ID": "E6",
+    "Time": "2026-11-21T16:07:00Z",
+    "Host": "FIN7",
+    "User": "ana",
+    "Source": "Proxy",
+    "Event": "Deny",
+    "Detail": "FX9 external upload blocked, zero body bytes sent"
+  },
+  {
+    "Case": "12",
+    "ID": "E7",
+    "Time": "2026-11-21T16:09:00Z",
+    "Host": "FIN7",
+    "User": "ana",
+    "Source": "Callback",
+    "Event": "Report",
+    "Detail": "Employee denies remote login and export"
+  },
+  {
+    "Case": "12",
+    "ID": "E8",
+    "Time": "2026-11-21T16:10:00Z",
+    "Host": "FIN7",
+    "User": "ops",
+    "Source": "ITSM",
+    "Event": "Status",
+    "Detail": "No containment confirmation. Finance owner available."
+  }
+]

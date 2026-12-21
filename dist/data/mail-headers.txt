@@ -1,0 +1,12 @@
+Received: from outbound.outside.example.org (192.0.2.10) by mx.example.test with ESMTP id M7
+Authentication-Results: mx.example.test; spf=pass smtp.mailfrom=outside.example.org; dkim=none; dmarc=fail header.from=benefits.example.test
+Return-Path: <dispatch@outside.example.org>
+From: Payroll <pay@benefits.example.test>
+To: Dev <dev@example.test>
+Reply-To: inbox@outside.example.test
+Subject: Payroll review needed
+Message-ID: <training-7@benefits.example.test>
+Date: Mon, 16 Nov 2026 10:01:00 +0000
+
+Training message. Inert, fictional destination below.
+hxxps://outside[.]example[.]test/review
